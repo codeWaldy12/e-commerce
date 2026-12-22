@@ -1,0 +1,10 @@
+@layer base {
+    body {
+        @apply bg-ground text-ink;
+    }
+
+    input {
+        @apply w-full p-2 rounded-xl border-2 border-ink;
+    }
+
+}
