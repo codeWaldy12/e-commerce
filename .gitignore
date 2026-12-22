@@ -4,6 +4,7 @@ node_modules
 .env.local
 
 dist
+src/styles/output.css
 
 .DS_Store
 Thumbs.db
