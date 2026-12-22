@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="src/styles/output.css" rel="stylesheet">
-    <title>Document</title>
+    <title>Connexion</title>
 </head>
 <body class="flex flex-col items-center justify-center min-h-screen">
     <main>
@@ -16,12 +16,12 @@
                     <div class="mb-4">
                         <label for="email">Adresse e-mail</label>
                         <br>
-                        <input type="email" name="email" id="email">
+                        <input type="email" name="email" id="email" placeholder="jesuisunexemple@exemple.com" class="mt-2">
                     </div>
                     <div class="mb-4">
                         <label for="password" class="pb-2">Mot de passe</label>
                         <br>
-                        <input type="password" name="password" id="password">
+                        <input type="password" name="password" id="password" class="my-2">
                     </div>
                 </div>
                 <a href="#" class="underline my-4 transition duration-300 ease-in-out hover:text-muted">Mot de passe oublié?</a>
@@ -29,7 +29,7 @@
             <button type="submit" id="submit" class="btn text-white bg-ink my-">Se connecter</button>
         </div>
         <p class="text-muted text-center pt-6 md:text-xl">
-            Pas encore de compte ? <a href="#" class="font-bold text-ink underline my-4 transition duration-300 ease-in-out hover:text-muted">créez un compte</a>
+            Pas encore de compte ? <a href="sign-in.html" class="font-bold text-ink underline my-4 transition duration-300 ease-in-out hover:text-muted">créez un compte</a>
         </p>
     </main>
 </body>
