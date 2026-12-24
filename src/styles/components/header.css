@@ -1,0 +1,43 @@
+@layer components {
+    .header-composant {
+        @apply relative flex h-16 items-center justify-between gap-2 border-b border-line bg-white px-2 text-ink md:h-18 md:gap-8 md:px-16;
+    }
+
+    .header-actions {
+        @apply flex items-center gap-1 md:gap-3;
+    }
+
+    .header-search {
+        @apply flex size-11 items-center justify-center gap-2
+            md:w-58 md:justify-start md:rounded-full md:border md:border-gray-400 md:px-4;
+    }
+
+    .search-toggle {
+    @apply flex size-11 shrink-0 cursor-pointer items-center justify-center md:size-auto;
+    }
+
+
+    .header-search input {
+        @apply hidden bg-transparent text-sm outline-none md:block;
+    }
+
+    .header-search:focus-within {
+        @apply outline-2 outline-offset-2 outline-muted;
+    }
+
+    .header-user {
+        @apply flex items-center gap-1;
+    }
+
+    .header-account {
+        @apply hidden md:block;
+    }
+
+    .header-user a {
+        @apply relative flex size-11 items-center justify-center;
+    }
+
+    .header-badge {
+        @apply absolute right-0 top-0.5 flex h-4.5 min-w-4.5 items-center justify-center rounded-full bg-ink px-1 text-[11px] font-semibold text-white;
+    }
+}
