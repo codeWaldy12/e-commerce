@@ -1,0 +1,19 @@
+@layer components {
+    .navbar {
+        @apply absolute left-0 top-full z-20 hidden w-full bg-white px-5 py-3 min-h-[calc(100dvh-4rem)]
+        md:static md:block md:w-auto md:min-h-0 md:p-0;
+    }
+
+    .navbar.is-open {
+        @apply block;
+    }
+
+    .navbar-list {
+        @apply flex flex-col md:flex-row md:gap-8;
+    }
+
+    .navbar-list a {
+        @apply flex min-h-16 items-center border-b border-line text-[22px] font-bold
+        md:min-h-11 md:border-0 md:text-[15px] md:font-medium;
+    }
+}

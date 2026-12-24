@@ -2,7 +2,12 @@
 @source not "./output.css"; 
 @import "./theme.css";
 @import "./base.css";
+@import "./components/navbar.css";
+@import "./components/header.css";
 @import "./components/button.css";
 
-
-
+@layer components {
+    .input-form {
+        @apply p-2 rounded-xl border-2 border-ink focus:outline-none;
+    }
+}
