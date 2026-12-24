@@ -41,3 +41,11 @@ export function validatePassword(value) {
 
     return { valid: true, message: "Mot de passe valide" };
 }
+
+export function validateLoginPassword(value) {
+    if(value.length === 0) {
+        return {valid: false, message: "Ne laissez pas le champ vide"};
+    }
+
+    return {valid: true, message: ""};
+}
