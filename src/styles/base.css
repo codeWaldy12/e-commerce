@@ -4,7 +4,10 @@
     }
 
     input {
-        @apply w-full p-2 rounded-xl border-2 border-ink;
+        @apply w-full p-2 rounded-xl border-2 border-ink focus:outline-none;
     }
 
+    input:user-invalid {
+        @apply border-red-500;
+    }
 }
