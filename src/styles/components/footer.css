@@ -1,0 +1,41 @@
+@layer components {
+    .footer {
+        @apply flex flex-col bg-ink px-5 py-7 text-line md:gap-10 md:px-16 md:pt-14 md:pb-8;
+    }
+
+    .footer-top {
+        @apply md:grid md:grid-cols-[2fr_repeat(3,minmax(0,1fr))] md:gap-12;
+    }
+
+    .footer-brand {
+        @apply flex flex-col gap-3;
+    }
+
+    .footer-logo {
+        @apply font-display text-[20px] leading-[normal] font-bold text-white md:text-[26px];
+    }
+
+    .footer-text {
+        @apply hidden max-w-80 text-[14px] leading-[1.6] text-line md:block;
+    }
+
+    .footer-nav {
+        @apply hidden flex-col gap-2.5 text-[14px] leading-[normal] md:flex;
+    }
+
+    .footer-nav-title {
+        @apply font-semibold text-white;
+    }
+
+    .footer-nav ul {
+        @apply flex flex-col gap-2.5;
+    }
+
+    .footer-nav a {
+        @apply hover:underline;
+    }
+
+    .footer-copyright {
+        @apply text-[13px] leading-[1.6] text-line md:border-t md:border-muted md:pt-5 md:leading-[normal];
+    }
+}

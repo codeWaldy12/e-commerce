@@ -1,0 +1,21 @@
+@layer components {
+    .feature-section {
+        @apply border-t border-line bg-white px-5 py-7 md:border-b md:px-16 md:py-10;
+    }
+
+    .feature-list {
+        @apply grid grid-cols-1 gap-5 md:grid-cols-3 md:gap-8;
+    }
+
+    .feature-item {
+        @apply flex flex-col gap-1 md:gap-1.5;
+    }
+
+    .feature-title {
+        @apply text-[16px] leading-[normal] font-semibold md:text-[17px];
+    }
+
+    .feature-text {
+        @apply text-[14px] leading-normal text-muted md:text-[15px];
+    }
+}

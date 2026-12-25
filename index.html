@@ -1,142 +1,290 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="src/styles/output.css" rel="stylesheet" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link href="src/styles/output.css" rel="stylesheet">
     <script src="src/js/components/header.js" defer></script>
     <title>Boutik</title>
-  </head>
-  <body>
-    <header class="header-composant">
+</head>
+<body>
+  <header class="header-composant">
       <div class="flex gap-3.5 items-center">
-        <button
-          class="btn-hamburger md:hidden"
-          type="button"
-          aria-label="ouvrir le menu"
-          aria-expanded="false"
-          aria-controls="navbar"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="32"
-            height="32"
-            viewBox="0 0 16 16"
-          >
-            <path
-              fill="currentColor"
-              fill-rule="evenodd"
-              d="M0 3.75A.75.75 0 0 1 .75 3h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 3.75M0 8a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 8m.75 3.5a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5z"
-              clip-rule="evenodd"
-            />
-          </svg>
-        </button>
-        <a href="index.html" class="font-bold text-ink text-2xl">Boutik</a>
+          <button class="btn-hamburger md:hidden" type="button" aria-label="ouvrir le menu" aria-expanded="false" aria-controls="navbar"> 
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+                  <path fill="currentColor" fill-rule="evenodd" d="M0 3.75A.75.75 0 0 1 .75 3h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 3.75M0 8a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 8m.75 3.5a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5z" clip-rule="evenodd"/>
+              </svg>
+          </button>
+          <a href="index.html" class="font-display font-bold text-ink text-2xl">Boutik</a>
       </div>
       <nav class="navbar" id="navbar" aria-label="navigation principale">
-        <ul class="navbar-list">
-          <li>
-            <a href="#">Femme</a>
-          </li>
-          <li>
-            <a href="#">Homme</a>
-          </li>
-          <li>
-            <a href="#">Accessoires</a>
-          </li>
-          <li>
-            <a href="#">Nouveautés</a>
-          </li>
-        </ul>
+          <ul class="navbar-list">
+              <li>
+                  <a href="#">Femme</a>
+              </li>
+              <li>
+                  <a href="#">Homme</a>
+              </li>
+              <li>
+                  <a href="#">Accessoires</a>
+              </li>
+              <li>
+                  <a href="#">Nouveautés</a>
+              </li>
+          </ul>
       </nav>
       <div class="header-actions">
-        <form role="search" class="header-search">
-          <label for="search-input" class="search-toggle">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="32"
-              height="32"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path
-                fill="currentColor"
-                d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-2.725 0-4.612-1.888T3 9.5t1.888-4.612T9.5 3t4.613 1.888T16 9.5q0 1.1-.35 2.075T14.7 13.3l6.3 6.3zM9.5 14q1.875 0 3.188-1.312T14 9.5t-1.312-3.187T9.5 5T6.313 6.313T5 9.5t1.313 3.188T9.5 14"
-              />
-            </svg>
-          </label>
-          <input
-            type="search"
-            name="q"
-            aria-label="Rechercher un article"
-            placeholder="Rechercher un article"
-            id="search-input"
-          />
-        </form>
-        <div class="header-user">
-          <div class="header-account">
-            <a href="login.html" aria-label="Mon compte">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="32"
-                height="32"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path
-                  fill="currentColor"
-                  d="M9.175 10.825Q8 9.65 8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12t-2.825-1.175M4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13t3.25.388t3.15 1.162q.725.375 1.163 1.088T20 17.2V20z"
-                />
-              </svg>
-            </a>
+          <form role="search" class="header-search">
+              <label for="search-input" class="search-toggle">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="currentColor" d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-2.725 0-4.612-1.888T3 9.5t1.888-4.612T9.5 3t4.613 1.888T16 9.5q0 1.1-.35 2.075T14.7 13.3l6.3 6.3zM9.5 14q1.875 0 3.188-1.312T14 9.5t-1.312-3.187T9.5 5T6.313 6.313T5 9.5t1.313 3.188T9.5 14"/>
+                  </svg>
+              </label>
+              <input type="search" name="q" aria-label="Rechercher un article" placeholder="Rechercher un article" id="search-input">
+          </form>
+          <div class="header-user">
+              <div class="header-account">
+                  <a href="login.html" aria-label="Mon compte">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true">
+                          <path fill="currentColor" d="M9.175 10.825Q8 9.65 8 8t1.175-2.825T12 4t2.825 1.175T16 8t-1.175 2.825T12 12t-2.825-1.175M4 20v-2.8q0-.85.438-1.562T5.6 14.55q1.55-.775 3.15-1.162T12 13t3.25.388t3.15 1.162q.725.375 1.163 1.088T20 17.2V20z"/>
+                      </svg>
+                  </a>
+              </div>
+              <div class="header-basket">
+                  <a href="#" aria-label="Mon panier">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true">
+                          <path fill="currentColor" d="M5.525 21q-.675 0-1.2-.413T3.6 19.525l-2.55-9.25Q.925 9.8 1.213 9.4T2 9h4.75l4.4-6.55q.125-.2.35-.325T11.975 2t.475.125t.35.325L17.2 9H22q.5 0 .788.4t.162.875l-2.55 9.25q-.2.65-.725 1.063t-1.2.412zm7.888-4.587Q14 15.825 14 15t-.587-1.412T12 13t-1.412.588T10 15t.588 1.413T12 17t1.413-.587M9.174 9H14.8l-2.825-4.2z"/>
+                      </svg>
+                      <span class="header-badge">4</span>
+                  </a>
+              </div>
           </div>
-          <div class="header-basket">
-            <a href="#" aria-label="Mon panier">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="32"
-                height="32"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path
-                  fill="currentColor"
-                  d="M5.525 21q-.675 0-1.2-.413T3.6 19.525l-2.55-9.25Q.925 9.8 1.213 9.4T2 9h4.75l4.4-6.55q.125-.2.35-.325T11.975 2t.475.125t.35.325L17.2 9H22q.5 0 .788.4t.162.875l-2.55 9.25q-.2.65-.725 1.063t-1.2.412zm7.888-4.587Q14 15.825 14 15t-.587-1.412T12 13t-1.412.588T10 15t.588 1.413T12 17t1.413-.587M9.174 9H14.8l-2.825-4.2z"
-                />
-              </svg>
-              <span class="header-badge">4</span>
-            </a>
-          </div>
-        </div>
       </div>
-    </header>
-    <main class="px-5 pt-8 pb-6 md:px-16 md:py-18">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 items-center">
-        <div class="flex flex-col justify-center gap-4 md:gap-6">
-          <p class="text-muted text-xs font-light md:font-semibold">
-            Collection hiver 2026
-          </p>
-          <h1
-            class="tracking-[-1px] md:tracking-[-1.5px] font-bold text-[38px] leading-[1.08] md:leading-[1.05] md:text-[64px]"
-          >
-            Des basiques qui durent, pensés pour tous les jours.
-          </h1>
-          <p class="md:max-w-120 text-base md:text-lg text-muted leading-[1.6]">
-            Vêtements et accessoires simples, confortables et faciles à
-            assortir. Livraison suivie et retours sous 14 jours.
-          </p>
+  </header>
+    <main>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 items-center px-5 pt-8 pb-6 md:px-16 md:py-18">
+            <div class="flex flex-col justify-center gap-4 md:gap-6">
+                <p class="text-muted text-xs font-light md:font-semibold">Collection hiver 2026</p>
+                <h1 class="tracking-[-1px] md:tracking-[-1.5px] font-bold text-[38px] leading-[1.08] md:leading-[1.05] md:text-[64px]">Des basiques qui durent, pensés pour tous les jours.</h1>
+                <p class="md:max-w-120 text-base md:text-lg  text-muted leading-[1.6]">Vêtements et accessoires simples, confortables et faciles à assortir. Livraison suivie et retours sous 14 jours.</p>
 
-          <div class="flex gap-4">
-            <a class="btn text-white bg-ink block" href="#">Collection</a>
-            <a
-              class="btn text-ink bg-transparent block border-ink border-2"
-              href="#"
-              >Nouveautés</a
-            >
-          </div>
+                <div class="flex gap-4">
+                    <a class="btn md:w-auto text-white bg-ink" href="#">Collection</a>
+                    <a class="btn md:w-auto text-ink bg-transparent border-ink border-[1.5px]" href="#">Nouveautés</a>
+                </div>
+            </div>
+            <div class="card h-70 rounded-2xl md:h-130 md:rounded-[20px]"></div>
         </div>
-        <div class="card h-70 md:h-130"></div>
-      </div>
+
+        <section aria-labelledby="categorie-title" class="py-6 px-5 md:pb-18 md:px-16">
+          <h2 id="categorie-title" class="text-[26px] mb-4 font-bold md:text-[32px] md:mb-6">Catégories</h2>
+          <ul class="grid grid-cols-2 gap-3 md:grid-cols-4 md:grid-flow-col md:gap-6">
+            <li class="card card-category overflow-hidden bg-[url('https://images.unsplash.com/photo-1611353230196-d43954b19316?w=600&auto=format&fit=crop&q=60')] bg-cover bg-center">
+                <a href="#" class="card-category-link">
+                    <div class="card-banner">
+                        <span class="card-banner-title">Homme</span>
+                        <span class="card-banner-subtitle">7 produits</span>
+                    </div>
+                </a>
+            </li>
+
+            <li class="card card-category overflow-hidden bg-[url(https://images.unsplash.com/photo-1568441556126-f36ae0900180?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)] bg-cover bg-center">
+              <a href="#" class="card-category-link">
+                <div class="card-banner">
+                    <span class="card-banner-title">Femme</span>
+                    <span class="card-banner-subtitle">7 produits</span>
+                </div>
+              </a>
+            </li>
+            <li class="card card-category overflow-hidden bg-[url(https://images.unsplash.com/photo-1595341888016-a392ef81b7de?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)] bg-cover bg-center">
+              <a href="#" class="card-category-link">
+                <div class="card-banner">
+                    <span class="card-banner-title">Chaussure</span>
+                    <span class="card-banner-subtitle">7 produits</span>
+                </div>
+              </a>
+            </li>
+            <li class="card card-category overflow-hidden bg-[url(https://images.unsplash.com/3/www.madebyvadim.com.jpg?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)] bg-cover bg-center">
+              <a href="#" class="card-category-link">
+                <div class="card-banner">
+                    <span class="card-banner-title">Accessoires</span>
+                    <span class="card-banner-subtitle">7 produits</span>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="produits-title" class="product-section">
+          <div class="product-heading">
+            <h2 id="produits-title" class="text-[26px] font-bold md:text-[32px]">Produits vedettes</h2>
+            <a href="#">Tout voir</a>
+          </div>
+
+          <ul class="product-list">
+            <li>
+              <article>
+                <div class="product-media">
+                  <a href="#" class="product-media-link" tabindex="-1" aria-hidden="true">Photo produit</a>
+                  <span class="product-badge">Nouveau</span>
+                  <button type="button" class="product-favorite" aria-label="Ajouter Chemise en lin Alba aux favoris">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="product-info">
+                  <span class="product-category">Femme</span>
+                  <h3 class="product-title"><a href="#">Chemise en lin Alba</a></h3>
+                  <span class="product-price">24 500 FCFA</span>
+                </div>
+              </article>
+            </li>
+            <li>
+
+              <article>
+                <div class="product-media">
+                  <a href="#" class="product-media-link" tabindex="-1" aria-hidden="true">Photo produit</a>
+                  <button type="button" class="product-favorite" aria-label="Ajouter Veste matelassée Kivu aux favoris">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="product-info">
+                  <span class="product-category">Homme</span>
+                  <h3 class="product-title"><a href="#">Veste matelassée Kivu</a></h3>
+                  <span class="product-price">48 000 FCFA</span>
+                </div>
+              </article>
+            </li>
+            <li>
+
+              <article>
+                <div class="product-media">
+                  <a href="#" class="product-media-link" tabindex="-1" aria-hidden="true">Photo produit</a>
+                  <button type="button" class="product-favorite" aria-label="Ajouter Sac cabas Tembo aux favoris">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="product-info">
+                  <span class="product-category">Accessoires</span>
+                  <h3 class="product-title"><a href="#">Sac cabas Tembo</a></h3>
+                  <span class="product-price">18 000 FCFA</span>
+                </div>
+              </article>
+            </li>
+
+            <li>
+              <article>
+                <div class="product-media">
+                  <a href="#" class="product-media-link" tabindex="-1" aria-hidden="true">Photo produit</a>
+                  <span class="product-badge">Nouveau</span>
+                  <button type="button" class="product-favorite" aria-label="Ajouter Baskets Congo Run aux favoris">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="product-info">
+                  <span class="product-category">Chaussures</span>
+                  <h3 class="product-title"><a href="#">Baskets Congo Run</a></h3>
+                  <span class="product-price">32 000 FCFA</span>
+                </div>
+              </article>
+            </li>
+          </ul>
+          <a href="#" class="product-more">Voir tous les produits</a>
+        </section>
+
+        <section aria-label="Nos engagements" class="feature-section">
+          <ul class="feature-list">
+            <li class="feature-item">
+              <h3 class="feature-title">Livraison suivie</h3>
+              <p class="feature-text">Suivez votre colis de la commande jusqu'à la porte.</p>
+            </li>
+
+            <li class="feature-item">
+              <h3 class="feature-title">Retours sous 14 jours</h3>
+              <p class="feature-text">Un article ne convient pas ? Renvoyez-le simplement.</p>
+            </li>
+
+            <li class="feature-item">
+              <h3 class="feature-title">Paiement sécurisé</h3>
+              <p class="feature-text">Le paiement se fait sur une page protégée.</p>
+            </li>
+          </ul>
+        </section>
     </main>
-  </body>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">Boutik</a>
+          <p class="footer-text">Boutique fictive créée pour s'entraîner au développement web. Aucun produit n'est réellement vendu.</p>
+        </div>
+
+        <nav class="footer-nav" aria-labelledby="footer-boutique">
+          <p id="footer-boutique" class="footer-nav-title">Boutique</p>
+          <ul>
+            <li>
+                <a href="#">Femme</a>
+            </li>
+            <li>
+                <a href="#">Homme</a>
+            </li>
+            <li>
+                <a href="#">Accessoires</a>
+            </li>
+            <li>
+                <a href="#">Nouveautés</a>
+            </li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-labelledby="footer-aide">
+          <p id="footer-aide" class="footer-nav-title">Aide</p>
+          <ul>
+            <li>
+                <a href="#">Livraison</a>
+            </li>
+            <li>
+                <a href="#">Retours</a>
+            </li>
+            <li>
+                <a href="#">Contact</a>
+            </li>
+            <li>
+                <a href="#">Questions fréquentes</a>
+            </li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-labelledby="footer-compte">
+          <p id="footer-compte" class="footer-nav-title">Mon compte</p>
+          <ul>
+            <li>
+                <a href="login.html">Connexion</a>
+            </li>
+            <li>
+                <a href="#">Mes commandes</a>
+            </li>
+            <li>
+                <a href="#">Mes favoris</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-copyright">&copy; 2026 Boutik</p>
+    </footer>
+</body>
 </html>

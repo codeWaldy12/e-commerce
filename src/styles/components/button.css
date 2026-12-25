@@ -1,11 +1,5 @@
 @layer components {
     .btn {
-        cursor: pointer;
-        width: 100%;
-        text-align: center;
-        margin-block: 1rem;
-        font-weight: bold;
-        border-radius: .7rem;
-        padding: 1rem;
+        @apply flex h-13 w-full cursor-pointer items-center justify-center rounded-[10px] px-7 text-center font-semibold;
     }
 }
