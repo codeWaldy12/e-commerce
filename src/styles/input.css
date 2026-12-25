@@ -2,6 +2,7 @@
 @source not "./output.css"; 
 @import "./theme.css";
 @import "./base.css";
+@import "./components/card.css";
 @import "./components/navbar.css";
 @import "./components/header.css";
 @import "./components/button.css";

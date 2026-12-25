@@ -10,4 +10,8 @@
     input:user-invalid {
         @apply border-red-500;
     }
+
+    img {
+        @apply w-full block object-cover;
+    }
 }
