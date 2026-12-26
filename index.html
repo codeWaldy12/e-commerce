@@ -124,84 +124,29 @@
             <a href="#">Tout voir</a>
           </div>
 
-          <ul class="product-list">
-            <li>
-              <article>
-                <div class="product-media">
-                  <a href="#" class="product-media-link" tabindex="-1" aria-hidden="true">Photo produit</a>
-                  <span class="product-badge">Nouveau</span>
-                  <button type="button" class="product-favorite" aria-label="Ajouter Chemise en lin Alba aux favoris">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>
-                    </svg>
-                  </button>
-                </div>
-
-                <div class="product-info">
-                  <span class="product-category">Femme</span>
-                  <h3 class="product-title"><a href="#">Chemise en lin Alba</a></h3>
-                  <span class="product-price">24 500 FCFA</span>
-                </div>
-              </article>
-            </li>
-            <li>
-
-              <article>
-                <div class="product-media">
-                  <a href="#" class="product-media-link" tabindex="-1" aria-hidden="true">Photo produit</a>
-                  <button type="button" class="product-favorite" aria-label="Ajouter Veste matelassée Kivu aux favoris">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>
-                    </svg>
-                  </button>
-                </div>
-
-                <div class="product-info">
-                  <span class="product-category">Homme</span>
-                  <h3 class="product-title"><a href="#">Veste matelassée Kivu</a></h3>
-                  <span class="product-price">48 000 FCFA</span>
-                </div>
-              </article>
-            </li>
-            <li>
-
-              <article>
-                <div class="product-media">
-                  <a href="#" class="product-media-link" tabindex="-1" aria-hidden="true">Photo produit</a>
-                  <button type="button" class="product-favorite" aria-label="Ajouter Sac cabas Tembo aux favoris">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>
-                    </svg>
-                  </button>
-                </div>
-
-                <div class="product-info">
-                  <span class="product-category">Accessoires</span>
-                  <h3 class="product-title"><a href="#">Sac cabas Tembo</a></h3>
-                  <span class="product-price">18 000 FCFA</span>
-                </div>
-              </article>
-            </li>
-
-            <li>
-              <article>
-                <div class="product-media">
-                  <a href="#" class="product-media-link" tabindex="-1" aria-hidden="true">Photo produit</a>
-                  <span class="product-badge">Nouveau</span>
-                  <button type="button" class="product-favorite" aria-label="Ajouter Baskets Congo Run aux favoris">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>
-                    </svg>
-                  </button>
-                </div>
-
-                <div class="product-info">
-                  <span class="product-category">Chaussures</span>
-                  <h3 class="product-title"><a href="#">Baskets Congo Run</a></h3>
-                  <span class="product-price">32 000 FCFA</span>
-                </div>
-              </article>
-            </li>
+          <ul class="product-list" id="product-list">
+            <!-- modele de carte pour le js  -->
+            <template id="product-card">
+              <li>
+                <article>
+                  <div class="product-media">
+                    <a href="#" class="product-media-link" tabindex="-1" aria-hidden="true"></a>
+                    <span class="product-badge"></span>
+                    <button type="button" class="product-favorite" aria-label="Ajouter aux favoris">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>
+                      </svg>
+                    </button>
+                  </div>
+  
+                  <div class="product-info">
+                    <span class="product-category"></span>
+                    <h3 class="product-title"><a href="#"></a></h3>
+                    <span class="product-price"></span>
+                  </div>
+                </article>
+              </li>
+            </template>
           </ul>
           <a href="#" class="product-more">Voir tous les produits</a>
         </section>
