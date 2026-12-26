@@ -8,6 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <link href="src/styles/output.css" rel="stylesheet">
     <script src="src/js/components/header.js" defer></script>
+    <script type="module" src="src/js/pages/home.js"></script>
     <title>Boutik</title>
 </head>
 <body>
@@ -123,7 +124,7 @@
             <h2 id="produits-title" class="text-[26px] font-bold md:text-[32px]">Produits vedettes</h2>
             <a href="#">Tout voir</a>
           </div>
-
+          <p id="product-status" role="status"></p>
           <ul class="product-list" id="product-list">
             <!-- modele de carte pour le js  -->
             <template id="product-card">

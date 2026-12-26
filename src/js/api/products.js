@@ -1,8 +1,10 @@
+import { CATEGORIES } from "../config/categories.js";
+
 async function getProducts(url) {
     const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
 
     if(!res.ok) {
-        new Error(`Erreur HTTP ${res.status}`)
+        throw new Error(`Erreur HTTP ${res.status}`)
     }
 
     const { products } = await res.json();
