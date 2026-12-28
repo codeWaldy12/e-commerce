@@ -1,4 +1,4 @@
-import { BUTTON_SELECTOR } from "../config/settings";
+import { BUTTON_SELECTOR } from "../config/settings.js";
 
 function handleClick(e) {
     const button = e.target.closest?.(BUTTON_SELECTOR);
