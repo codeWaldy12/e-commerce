@@ -31,6 +31,10 @@
         @apply absolute right-2.5 bottom-3 flex size-11 cursor-pointer items-center justify-center rounded-full bg-white shadow-[0_1px_4px_rgba(0,0,0,0.15)];
     }
 
+    .product-favorite[aria-pressed="true"] svg {
+        @apply fill-red-500 stroke-red-500;
+    }
+
     .product-info {
         @apply flex flex-col gap-0.5 pt-3 text-[16px] leading-[normal];
     }
