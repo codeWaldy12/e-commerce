@@ -1,5 +1,10 @@
 import  {validateEmail, validateLoginPassword} from '../utils/validation.js';
 import  {showError} from '../utils/form.js';
+import { renderHeader } from '../components/header.js';
+import { renderFooter } from '../components/footer.js';
+
+renderHeader({ minimal: true });
+renderFooter({ minimal: true });
 
 const formLogIn = document.querySelector("#form-login");
 const emailInput = document.querySelector("#email");

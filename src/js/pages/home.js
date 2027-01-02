@@ -2,6 +2,11 @@ import { getProductsByGroup } from '../api/products.js';
 import { createCard } from '../components/productCard.js';
 import { CARD_PREVIEW_LIMIT } from '../config/settings.js';
 import { initFavorites } from '../components/favorite.js';
+import { renderHeader } from '../components/header.js';
+import { renderFooter } from '../components/footer.js';
+
+renderHeader();
+renderFooter();
 
 async function renderProducts(group) {
     const list = document.querySelector('#product-list');
