@@ -1,7 +1,7 @@
 @layer components {
     .navbar {
         @apply absolute left-0 top-full z-20 hidden w-full bg-white px-5 py-3 min-h-[calc(100dvh-4rem)]
-        md:static md:block md:w-auto md:min-h-0 md:p-0;
+        lg:static lg:block lg:w-auto lg:min-h-0 lg:p-0;
     }
 
     .navbar.is-open {
@@ -9,11 +9,11 @@
     }
 
     .navbar-list {
-        @apply flex flex-col md:flex-row md:gap-8;
+        @apply flex flex-col lg:flex-row lg:gap-8;
     }
 
     .navbar-list a {
         @apply flex min-h-16 items-center border-b border-line text-[22px] font-bold
-        md:min-h-11 md:border-0 md:text-[15px] md:font-medium;
+        lg:min-h-11 lg:border-0 lg:text-[15px] lg:font-medium;
     }
 }

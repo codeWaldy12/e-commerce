@@ -1,6 +1,6 @@
 const template = `
     <div class="flex gap-3.5 items-center">
-        <button class="btn-hamburger md:hidden" type="button" aria-label="ouvrir le menu" aria-expanded="false" aria-controls="navbar">
+        <button class="btn-hamburger lg:hidden" type="button" aria-label="ouvrir le menu" aria-expanded="false" aria-controls="navbar">
             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
                 <path fill="currentColor" fill-rule="evenodd" d="M0 3.75A.75.75 0 0 1 .75 3h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 3.75M0 8a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 8m.75 3.5a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5z" clip-rule="evenodd"/>
             </svg>
